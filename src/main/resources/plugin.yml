@@ -1,0 +1,15 @@
+
+name: InfernalCrossbow
+version: 1.0.0
+main: com.interio.infernal.InfernalCrossbowPlugin
+api-version: '26.1'
+
+commands:
+  InfernalBow:
+    description: Infernal Crossbow command
+    usage: /InfernalBow give <player>
+    permission: infernalbow.admin
+
+permissions:
+  infernalbow.admin:
+    default: op
