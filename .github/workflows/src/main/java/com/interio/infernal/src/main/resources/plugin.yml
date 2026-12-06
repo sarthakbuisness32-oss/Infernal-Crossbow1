@@ -1,0 +1,18 @@
+
+name: InfernalCrossbow
+version: 1.0.0
+main: com.interio.infernal.InfernalCrossbowPlugin
+api-version: '26.1'
+author: Interio
+description: The Infernal Crossbow god weapon
+
+commands:
+  InfernalBow:
+    description: Gives the Infernal Crossbow
+    usage: /InfernalBow give <player>
+    permission: infernalbow.admin
+
+permissions:
+  infernalbow.admin:
+    description: Allows use of InfernalBow commands
+    default: op
